@@ -1,0 +1,11 @@
+[
+    {
+        "id": "EMP001",
+        "first_name": "John",
+        "last_name": "Doe",
+        "email": "john@company.com",
+        "department": "HR",
+        "joining_date": "2023-01-15",
+        "is_active": true
+    }
+]
